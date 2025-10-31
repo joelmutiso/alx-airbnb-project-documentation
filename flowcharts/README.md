@@ -14,4 +14,4 @@ This is different from a DFD (which shows how data moves) or a Use Case Diagram 
 
 This diagram details the complete workflow from the moment a guest requests to book a property to the final confirmation, including date validation, payment processing, and error handling.
 
-![Property Booking Process Flowchart](property_booking_flowchart.png)
+![Property Booking Process Flowchart](data-flow-diagram.png)
